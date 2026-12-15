@@ -21,11 +21,6 @@ export function BackToHomeButton({ variant = 'default', className = '' }: BackTo
             key: 'home',
             label: ['home', 'page'],
             path: '/desktop'
-        },
-        {
-            key: 'dashboard',
-            label: ['Dash', 'board'],
-            path: '/dashboard'
         }
     ];
 

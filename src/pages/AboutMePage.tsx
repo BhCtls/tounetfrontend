@@ -40,9 +40,9 @@ export function AboutMePage() {
             />
             <div className="font-fwqingyin text-center md:text-left">
               <h1 className="text-2xl font-bold mb-2">透明</h1>
-              <p className="mb-1">透明是一个简单的人。人如其名，透明是小透明一枚。</p>
-              <p className="mb-1">04 | 男性 | 石家庄&杭州</p>
-              <p>re:stage | 学マス | 街机&移动端音游 | 同人音乐 | 写博客</p>
+              <p className="mb-1">咪？</p>
+              <p className="mb-1">04 | 男性 | 石家庄&北京</p>
+              <p>re:stage | coding | 街机&移动端音游 | 同人音乐 | 写博客</p>
             </div>
           </div>
 
