@@ -7,10 +7,12 @@ export interface AppEntry {
   description: string;
 }
 
+export const OTOGE_URL = 'https://searchall.vercel.app'
+export const TOOLS_URL = 'https://mmhyw.vercel.app'
+
 export const APPS: AppEntry[] = [
-  { name: '工具集', emoji: '🔧', url: 'https://mmhyw.vercel.app', description: '卡面预览、课程小工具等' },
-  { name: '查询系统', emoji: '🔍', url: 'https://searchall.vercel.app', description: '查询音乐游戏歌曲与收藏品' },
-  { name: '自由定数表', emoji: '📊', url: '/freedom-const', description: '自由的定数表生成' },
+  { name: '音游站', emoji: '🎵', url: OTOGE_URL, description: '收藏品查询、B50 出图与能力分析、定数表、卡面工具' },
+  { name: '学习工具', emoji: '🔧', url: TOOLS_URL, description: '积分练习、控制系统、光学、卡诺图等课程小工具' },
   { name: '博客', emoji: '📑', url: 'https://blog-three-virid-41.vercel.app', description: '个人博客，不定期更新' },
   { name: '赞助我……', emoji: '🥺', url: '/sponsor', description: '支持开发者' },
 ];
