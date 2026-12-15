@@ -5,13 +5,6 @@ import { AboutMePage } from './pages/AboutMePage';
 import { AnnouncementsPage } from './pages/AnnouncementsPage';
 import { LicensePage } from './pages/LicensePage';
 import { SponsorPage } from './pages/SponsorPage';
-import { OTOGE_URL } from './data/apps';
-
-// 旧地址：定数表已搬到音游站
-function GoOtoge({ path }: { path: string }) {
-  window.location.replace(OTOGE_URL + path);
-  return null;
-}
 
 function App() {
   return (
@@ -22,10 +15,9 @@ function App() {
           <Route path="/about" element={<AboutMePage />} />
           <Route path="/desktop" element={<HomePage />} />
           <Route path="/sponsor" element={<SponsorPage />} />
-          <Route path="/freedom-const" element={<GoOtoge path="/freedom-const" />} />
           <Route path="/announcements" element={<AnnouncementsPage />} />
           <Route path="/license" element={<LicensePage />} />
-          {/* 旧的登录/面板/启动器地址统一回主页 */}
+          {/* 未知地址回主页 */}
           <Route path="*" element={<Navigate to="/desktop" replace />} />
         </Routes>
       </Router>
