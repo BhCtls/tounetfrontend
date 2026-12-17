@@ -40,7 +40,7 @@ export function HomePage() {
         fontSize: 'x-large',
         textShadow: 'darkgray 1px 1px 1px'
       }}>
-  <h1>Tounet 5.5.1 202605</h1>
+  <h1>Tounet 5.5.2 202612</h1>
       </div>
 
       {/* Switch and Login */}
